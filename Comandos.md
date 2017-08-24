@@ -1,4 +1,6 @@
 Comandos para realizar as seguintes tarefas:
+
+
 a) Exibir o conteúdo de um arquivo, via linha de comandos, com as linhas numeradas.
 R:cat arq.txt -n
 
