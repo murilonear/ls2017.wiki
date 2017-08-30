@@ -1,10 +1,10 @@
-### (a) Quantos produtos/serviços existem na figura?
+## (A)
 Existem 297 produtos/serviços no diagrama.
 
-### (b) Quantos produtos/serviços você conhece?
+## (B)
 Dos 297 produtos/serviços existentes no diagrama, conheço 11 deles.
 
-### (c) Selecione 10 produtos/serviços que você NÃO conhece e ambiente-se com o que eles oferecem, escreva um resumo de um parágrafo para cada um dos 10 desconhecidos;
+## (C)
 * [Dataflow](https://cloud.google.com/dataflow/?hl=pt-br)
 
 É um modelo de programação unificado e um serviço gerenciado para desenvolver e executar diversos padrões de processamentos de dados. Inclui SDKS para definir fluxos de trabalho de processamento de dados, além de um serviço gerenciado do Cloud Platform para executá-los em recursos do Google Cloud Platform, como Compute Engine, BigQuery e outros. É totalmente gerenciado, administrando com transparência o tempo de vida dos recursos e fornece dinamicamente recursos para minimizar a latência e, ao mesmo tempo, garantir alta eficiência de utilização. Os SDKs do Apache Beam, disponíveis em Java e Python, permitem aos desenvolvedores implementar extensões personalizadas e escolher mecanismos de execução alternativos.
@@ -44,3 +44,46 @@ A proposta é transformar servidores de commodities em sistemas de arquivos do b
 * [Shippable](https://www.shippable.com/)
 
 É uma plataforma de nuvem hospedada que fornece integração, implantação e testes contínuos hospeadados para depósitos Github e BitBucket. O serviço de integração contínua do Shippable é construído usando o Docker. É possível definir fluxos de trabalho com uma linguagem de configuração declarativa que é fácil de aprender e pode ser temporizada e versionada como código. É possível conectar suas ferramentas e seus processos do DevOps em linhas de montagem interligadas que podem colaborar conforme necessário.
+
+## (D) (E)
+
+## App Definition & Development
+
+* ### Database & Data Warehouse
+* ### Streaming
+* ### SCM
+* ### Registry Services
+* ### Application Definition
+
+## Orchestration & Management
+
+* ### Scheduling & Orchestration
+* ### Coordination & Service Discovery
+* ### Service Management
+
+## Runtime
+
+* ### Cloud-Native Storage
+* ### Container Runtime
+* ### Cloud-Native Network
+
+## Provisioning
+
+* ### Bare Metal
+* ### Infr. Automation
+* ### Host Management / Tooling
+* ### CI/CD
+* ### CI/CD Security
+
+## Public Cloud
+
+## Platforms
+
+* ### PaaS / Container Service
+* ### Serverless/Event-based
+
+## Observability & Analysis
+
+* ### Monitoring
+* ### Logging
+* ### Tracing
