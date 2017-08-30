@@ -28,3 +28,19 @@ Permite monitorar e gerenciar facilmente todo o seu site. Com Infrakit, informa�
 * [Quobyte](https://www.quobyte.com/)
 
 A proposta é transformar servidores de commodities em sistemas de arquivos do banco de dados com o software. O sistema de arquivos de próxima geração do Quobyte unifica armazenamento de arquivos, blocos e objetos para aplicativos corporativos e científicos. Com base em uma década de pesquisa, seu núcleo de sistema de arquivos paralelo serve cargas de trabalho de baixa latência e alta taxa em um único sistema. Começando com quatro servidores, o Quobyte pode ser uma unidade estendida por unidade e servidor por servidor. Como uma arquitetura compartilhada, a IOPS e a taxa de transferência escalam linearmente com cada recurso adicionado. Todo hardware uma momento falhará, então construíram alta disponibilidade e proteção de dados em cada componente. Juntamente com uma ampla funcionalidade de gerenciamento, o Quobyte lida automaticamente com falhas e permite atualizações não disruptivas.
+
+* [Docker](https://www.docker.com)
+
+É a principal plataforma de contêiner de software do mundo. Desenvolvedores usam o Docker para eliminar problemas de "trabalhos na minha máquina" ao colaborar com o código com colegas de trabalho. Os operadores usam o Docker para executar e gerenciar aplicativos lado a lado em recipientes isolados para obter uma melhor densidade de computação. As empresas usam o Docker para criar linhas de entrega de software ágil para enviar novos recursos de forma mais rápida, mais segura e com confiança para aplicativos Linux, Windows Server e Linux-mainframe. Pode ser usado para automatizar as tarefas repetitivas de configurar e configurar ambientes de desenvolvimento para que os desenvolvedores possam se concentrar no que importa: que é criar um bom software.
+
+* [IBM Bluemix](www.ibm.com/Bluemix‎)
+
+É a oferta de nuvem mais recente da IBM. Permite que as organizações e os desenvolvedores criem, implementem e gerenciem aplicativos na nuvem de maneira fácil e rápida. O Bluemix é uma implementação da Arquitetura de Nuvem Aberta da IBM baseada em Cloud Foundry, uma plataforma como serviços de código aberto. O Bluemix oferece serviços em nível empresarial que podem ser facilmente integrados aos seus aplicativos de nuvem sem que seja necessário saber como instalá-los ou configurá-los. É possível aproveitar o ecossistema de frameworks e serviços de tempo de execução em crescimento. Além de proporcionar frameworks e serviços adicionais, o Bluemix fornece um painel para que você crie, visualize e gerencie seus aplicativos e serviços, bem como monitorar o uso dos recursos do seu aplicativo. O painel do Bluemix também oferece a possibilidade de gerenciar organizações, espaços e acesso do usuário. 
+
+* [Spark Apache](https://spark.apache.org/)
+
+É um mecanismo rápido e geral para o processamento de dados em grande escala. Possui um avançado mecanismo de execução DAG que suporta fluxo de dados acíclico e computação em memória, oferece mais de 80 operadores de alto nível que facilitam a criação de aplicativos paralelos. Pode ser usado de forma interativa dos escudos Scala, Python e R. Spark alimenta uma pilha de bibliotecas, incluindo SQL e DataFrames, MLlib para aprendizagem de máquinas, GraphX e Spark Streaming. É executado em Hadoop, Mesos, autônomo e na nuvem. Pode acessar diversas fontes de dados, incluindo HDFS, Cassandra, HBase e S3.
+
+* [Shippable](https://www.shippable.com/)
+
+É uma plataforma de nuvem hospedada que fornece integração, implantação e testes contínuos hospeadados para depósitos Github e BitBucket. O serviço de integração contínua do Shippable é construído usando o Docker. É possível definir fluxos de trabalho com uma linguagem de configuração declarativa que é fácil de aprender e pode ser temporizada e versionada como código. É possível conectar suas ferramentas e seus processos do DevOps em linhas de montagem interligadas que podem colaborar conforme necessário.
