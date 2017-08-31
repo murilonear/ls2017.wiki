@@ -45,45 +45,65 @@ A proposta é transformar servidores de commodities em sistemas de arquivos do b
 
 É uma plataforma de nuvem hospedada que fornece integração, implantação e testes contínuos hospeadados para depósitos Github e BitBucket. O serviço de integração contínua do Shippable é construído usando o Docker. É possível definir fluxos de trabalho com uma linguagem de configuração declarativa que é fácil de aprender e pode ser temporizada e versionada como código. É possível conectar suas ferramentas e seus processos do DevOps em linhas de montagem interligadas que podem colaborar conforme necessário.
 
-## (D) (E)
+## (D) (E) (F)
 
 ## App Definition & Development
 
 * ### Database & Data Warehouse
+     [Microsoft SQL Server](https://www.microsoft.com/pt-br/sql-server/sql-server-2016)
 * ### Streaming
+     [Dataflow](https://cloud.google.com/dataflow/?hl=pt-br)
 * ### SCM
+     [Github](https://github.com)
 * ### Registry Services
+     [Amazon ECR](https://aws.amazon.com/pt/ecr/)
 * ### Application Definition
+     [Bitnami](https://bitnami.com)
 
 ## Orchestration & Management
 
 * ### Scheduling & Orchestration
+     [Amazon ECS](https://aws.amazon.com/pt/ecs/)
 * ### Coordination & Service Discovery
+     [Etcd](https://coreos.com/etcd)
 * ### Service Management
-
+     [Vamp](http://vamp.io)
 ## Runtime
 
 * ### Cloud-Native Storage
+     [Quobyte](https://www.quobyte.com)
 * ### Container Runtime
+     [Cri-o](https://github.com/kubernetes-incubator/cri-o)
 * ### Cloud-Native Network
+     [Midokura](https://www.midokura.com)
 
 ## Provisioning
 
 * ### Bare Metal
+     [Vmware](https://www.vmware.com)
 * ### Infr. Automation
+     [Infrakit](https://infrakit.com/en/)
 * ### Host Management / Tooling
+     [Puppet](https://puppet.com)
 * ### CI/CD
+     [Shippable](https://www.shippable.com)
 * ### CI/CD Security
-
+     [Anchore](https://anchore.io)
 ## Public Cloud
+ [Amazon Web Services](https://aws.amazon.com/pt/)
 
 ## Platforms
 
 * ### PaaS / Container Service
+     [Docker](https://www.docker.com)
 * ### Serverless/Event-based
+     [Cloud Functions](https://cloud.google.com/functions/?hl=pt-br)
 
 ## Observability & Analysis
 
 * ### Monitoring
+     [Dynatrace](https://www.dynatrace.com)
 * ### Logging
+     [Graylog](https://www.graylog.org)
 * ### Tracing
+     [Opentracing](http://opentracing.io)
