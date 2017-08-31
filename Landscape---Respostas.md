@@ -107,3 +107,7 @@ A proposta é transformar servidores de commodities em sistemas de arquivos do b
      [Graylog](https://www.graylog.org)
 * ### Tracing
      [Opentracing](http://opentracing.io)
+
+### Atividade Supervisionada 30/08
+
+Dada a quantidade de produtos/serviços apresentados na figura, eu teria interesse em conhecer boa parte deles pois me daria uma maior flexibilidade de escolhas em um projeto de desenvolvimento de software. Ao conhecer mais ferramentas, posso ter acesso a outros recursos que podem facilitar ou agilizar o trabalho e que sem o conhecimento das ferramentas, acabaria passando despercebidos. Conhecer uma boa variedade de ferramentas para cada atividade facilita em sua escolha, uma funcionalidade que pode existir em uma ferramenta que outras não possuem, uma característica procurada que conhecendo apenas os mais básicos não seria encontrada. Na figura foram apresentados 297 produtos/serviços diferentes para resolver diversas situações, destas menos de 5% eram conhecidas por mim, isto mostra que a variedade de ferramentas que eu possuía conhecimento para resolver situações era bem curta e limitada, ao ter contato com novas e conhecê-las, pude notar uma maior flexibilidade de escolhas que podem vir a me auxiliar futuramente em um futuro projeto que venha participar.
