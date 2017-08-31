@@ -90,7 +90,7 @@ A proposta é transformar servidores de commodities em sistemas de arquivos do b
 * ### CI/CD Security
      [Anchore](https://anchore.io)
 ## Public Cloud
- [Amazon Web Services](https://aws.amazon.com/pt/)
+  [Amazon Web Services](https://aws.amazon.com/pt/)
 
 ## Platforms
 
