@@ -13,3 +13,20 @@
 
 #### [52 - Wit.ai](https://wit.ai/)
 #### A plataforma torna mais fácil para os desenvolvedores criarem aplicativos e dispositivos aos quais você pode conversar ou enviar texto. Permitindo o desenvolvimento em linguagem natural aberta e extensível, ajudando os desenvolvedores a gerenciar a intenção de conversação e permite que a lógica comercial personalizada seja implementada usando o JavaScript.
+
+### Tools
+#### [56 - Grafana](https://grafana.com/)
+#### Grafana permite consultar, visualizar, alertar e compreender suas métricas, independentemente do local de armazenamento. É possível criar, explorar e compartilhar painéis com a equipe e promover uma cultura orientada a dados. É usado para a criação de painéis de instrumentos úteis e elegantes para dados de várias fontes, permite que cronogramas de diferentes gráficos sejam sincronizados, facilitando análises e monitoramento.
+
+#### [57 - Airflow](https://github.com/apache/incubator-airflow)
+#### O airflow pode ser usado para criar fluxos de trabalho conforme os gráficos acíclicos das tarefas. O agendador do airflow executa suas tarefas em uma série de sequencias enquanto segue as dependências especificadas. É dinâmico, permitindo a geração de uma pipeline dinâmica, que possibilita o código de escrita que instancia as condutas dinamicamente.
+
+#### [77 - Yarn](https://yarnpkg.com/)
+#### É um gerenciador de pacotes para seu código, permite que você use e compartilhe código com outros desenvolvedores no mundo. O Yarn faz isso com rapidez, segurança e confiabilidade, permitindo que você use soluções de outros desenvolvedores para problemas diferentes, tornando mais fácil desenvolver seu software.
+
+### Languages-and-frameworks
+#### [91 - Caffe](https://github.com/BVLC/caffe)
+#### É uma estrutura de aprendizagem profunda, com expressão, velocidade e modularidade em mente. Concentra-se principalmente em redes convolutivas para aplicações de visão por computador, é uma escolha sólida e popular para tarefas relacionadas à visão por computador e permite baixar muitos modelos bem-sucedidos feitos pelos usuários da Caffe.
+
+#### [95 - JuMP](https://jump.readthedocs.io/en/latest/)
+#### É uma linguagem de modelagem específica de domínio para otimização matemática incorporada em Julia. Suporta uma série de solucionadores de código aberto e comercial para uma variedade de classes de problemas, incluindo programação linear, programação de inteiro inteiro, programação cônica de segunda ordem, programação semideterminada e programação não - linear, possui diversos recursos como a facilidade em seu uso ao utilizar expressões matemáticas naturais, tem rapidez, independência do Solver, possui acesso a técnicas algorítmicas avançadas e tem facilidade em sua incorporação por ser em si puramente escrito em Julia.
