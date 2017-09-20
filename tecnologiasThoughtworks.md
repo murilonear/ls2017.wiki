@@ -1,0 +1,1 @@
+### Lista de tecnologias ainda desconhecidas/obscuras.
