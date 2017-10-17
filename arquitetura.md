@@ -7,22 +7,42 @@
 
 ![Exemplo 1](<a href="http://pt-br.tinypic.com?ref=24q2uqb" target="_blank"><img src="http://i66.tinypic.com/24q2uqb.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
 
+
+
 ![Exemplo 2](<a href="http://pt-br.tinypic.com?ref=r77tw1" target="_blank"><img src="http://i64.tinypic.com/r77tw1.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+
+
 
 ![Exemplo 3](<a href="http://pt-br.tinypic.com?ref=25su7sw" target="_blank"><img src="http://i67.tinypic.com/25su7sw.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
 
+
+
 ![Exemplo 4](<a href="http://pt-br.tinypic.com?ref=2cgfzf5" target="_blank"><img src="http://i67.tinypic.com/2cgfzf5.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+
+
 
 ![Exemplo 5](<a href="http://pt-br.tinypic.com?ref=2e4ya13" target="_blank"><img src="http://i64.tinypic.com/2e4ya13.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
 
+
+
 ![Exemplo 6](<a href="http://pt-br.tinypic.com?ref=2zr3s3p" target="_blank"><img src="http://i63.tinypic.com/2zr3s3p.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+
+
 
 ![Exemplo 7](<a href="http://pt-br.tinypic.com?ref=1zf7d79" target="_blank"><img src="http://i65.tinypic.com/1zf7d79.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
 
+
+
 ![Exemplo 8](<a href="http://pt-br.tinypic.com?ref=1zqf3ie" target="_blank"><img src="http://i66.tinypic.com/1zqf3ie.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+
+
 
 ![Exemplo 9](<a href="http://pt-br.tinypic.com?ref=2621mqp" target="_blank"><img src="http://i63.tinypic.com/2621mqp.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
 
+
+
 ![Exemplo 10](<a href="http://pt-br.tinypic.com?ref=o87v4k" target="_blank"><img src="http://i65.tinypic.com/o87v4k.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
+
+
 
 ![Exemplo 11](<a href="http://pt-br.tinypic.com?ref=2zqbxif" target="_blank"><img src="http://i66.tinypic.com/2zqbxif.jpg" border="0" alt="Image and video hosting by TinyPic"></a>)
