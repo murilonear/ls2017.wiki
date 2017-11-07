@@ -7,4 +7,17 @@ Como comentado no item (b), a ferramenta disponibiliza diversos modos de facilit
 
 
 
-## Até o atual momento não consegui instalar o Softvis3d e fazer funcionar, fica apresentando um erro que não conheço.
+### Até o atual momento não consegui instalar o Softvis3d e fazer funcionar, fica apresentando um erro que não conheço.
+Resultados abaixo feitos a partir da versão live demo do Softvis3d.
+
+Representação 3D de um software.
+<a href="http://pt-br.tinypic.com?ref=vfl85y" target="_blank"><img src="http://i64.tinypic.com/vfl85y.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+Representação por nome de pacote.
+<a href="http://pt-br.tinypic.com?ref=1434500" target="_blank"><img src="http://i68.tinypic.com/1434500.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+Representação por complexidade.
+<a href="http://pt-br.tinypic.com?ref=4hqnm" target="_blank"><img src="http://i65.tinypic.com/4hqnm.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+Representação por linhas de código.
+<a href="http://pt-br.tinypic.com?ref=25at4bk" target="_blank"><img src="http://i63.tinypic.com/25at4bk.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
